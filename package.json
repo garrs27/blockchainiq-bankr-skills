@@ -1,0 +1,18 @@
+{
+  "name": "blockchainiq-bankr-skills",
+  "version": "1.0.0",
+  "description": "Bankr skills package for the Blockchain IQ x402 pay-per-call crypto data API: market brief, event risk, and chain activity skills that pay per call in USDC on Base via x402.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "demo:brief": "node skills/blockchainiq-market-brief/scripts/brief.mjs",
+    "demo:event-risk": "node skills/blockchainiq-event-risk/scripts/event-risk.mjs",
+    "demo:networks": "node skills/blockchainiq-chain-activity/scripts/networks.mjs"
+  },
+  "dependencies": {
+    "@x402/evm": "2.31.0",
+    "@x402/fetch": "2.31.0",
+    "viem": "2.58.0"
+  }
+}
